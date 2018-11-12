@@ -1,5 +1,9 @@
 # **Accessing Android hardware**
 
+
+Youtube Link: https://youtu.be/33GUUiqwins
+
+
 ## Its Important to set all permissions for android hardware in manifest.xml file
 
  The below figure is manifest.xml file
