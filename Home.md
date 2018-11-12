@@ -11,6 +11,9 @@ For capturing images and video we use the android.hardware.camera2 API or camera
 To capture images we use MediaStore.ACTION_IMAGE_CAPTUREor MediaStore.ACTION_VIDEO_CAPTURE as an intent action type
 
 
+Camera Using Bitmaps
+
+
 ![fig2](https://github.com/Dileep1111/MobileICP4/blob/master/Source/ScreenShots/camera_bitmap2.png?raw=true)
 
 
